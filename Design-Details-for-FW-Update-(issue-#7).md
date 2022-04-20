@@ -1,2 +1,2 @@
-# High Level Architecture
-## Overview Diagram
+# Architecture
+## High Level Diagram

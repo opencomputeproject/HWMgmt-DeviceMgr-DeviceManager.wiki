@@ -141,8 +141,7 @@ Regular meetings are held on the 2nd and 4th Tuesday of the month. For meeting l
 :- [https://www.youtube.com/watch?v=aU3JDRLGmXg&feature=youtu.be October 30th, 2018: first regular meeting]
 :- [https://www.youtube.com/watch?v=UiLuPUKHVWo&feature=youtu.be October 16th, 2018: Kickoff Call]
 
-
-# Github Process for repository
+== Github Process for repository ==
 
 Issue is Opened – initial submittal (Read access role)
 * Community clarifies Issue via comments. Comments can be made individually or via a meeting. Comments may include guidance for the solution.
